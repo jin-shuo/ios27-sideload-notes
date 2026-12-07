@@ -1,0 +1,27 @@
+# 第三方二进制与签名材料 —— 一律不进仓库，只给地址 + SHA-256
+*.ipa
+*.tipa
+*.p12
+*.pfx
+*.key
+*.pem
+*.cer
+*.mobileprovision
+*.dylib
+*.deb
+*.app
+*.appex
+
+# 隐私：可能含设备与账号信息的原始记录
+*.log
+*.ips
+*.crash
+**/Tweaks/
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp

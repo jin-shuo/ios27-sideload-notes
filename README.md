@@ -199,7 +199,7 @@ iOS 要求进程里映射的任何代码至少有 ad-hoc 签名，JIT-less 模�
 
 ## 七、相关
 
-- [nyxian-procursus-jailed-notes](https://github.com/2151649856sjs-create/nyxian-procursus-jailed-notes) —— 同一作者的另一份 iOS 实测记录：未越狱 iPhone 上跑 Nyxian + Procursus Jailed，侧载与证书、Recovery、`.nxt2c` 格式与 bootstrap 的逆向笔记。
-- [workbuddy-video-skin](https://github.com/2151649856sjs-create/workbuddy-video-skin) —— 和侧载无关，是 WorkBuddy 桌面端的首页视频壁纸皮肤，纯 CSS。
+- [nyxian-procursus-jailed-notes](https://github.com/jin-shuo/nyxian-procursus-jailed-notes) —— 同一作者的另一份 iOS 实测记录：未越狱 iPhone 上跑 Nyxian + Procursus Jailed，侧载与证书、Recovery、`.nxt2c` 格式与 bootstrap 的逆向笔记。
+- [workbuddy-video-skin](https://github.com/jin-shuo/workbuddy-video-skin) —— 和侧载无关，是 WorkBuddy 桌面端的首页视频壁纸皮肤，纯 CSS。
 
 License: MIT
